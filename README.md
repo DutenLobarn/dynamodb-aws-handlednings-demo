@@ -32,8 +32,7 @@ Create **two tables** in `eu-north-1`:
 
 - `Movies` with **Partition key**: `id (String)`
 - `Reviews` with **Partition key**: `id (String)`
-
-> Optional (recommended for real apps): add a GSI on `Reviews` with partition key `movieId` so you can query by movie efficiently. This starter uses `Scan` for simplicity.
+-  Addedd a GSI on `Reviews` with partition key `movieId` so you can query by movie efficiently. This starter uses `Scan` for simplicity.
 
 ## Local Dev (optional)
 
